@@ -1,65 +1,59 @@
-import Image from "next/image";
+import React from 'react'
 
-export default function Home() {
+const page = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+    <div>
+        <h4></h4># About MrBeast
+
+**MrBeast**, jinka real naam **Jimmy Donaldson** hai, duniya ke sabse mashhoor aur influential YouTubers mein se ek hain. Wo apne high-budget challenge videos, massive giveaways, aur large-scale charity projects ke liye globally jaane jaate hain.
+
+## Early Life
+
+Jimmy Donaldson ka janam **7 May 1998** ko United States mein hua. Unhone sirf 13 saal ki age mein YouTube shuru kiya. Shuruaat mein unke videos simple hote the, lekin dheere-dheere unhone unique aur engaging content banana start kiya.
+
+## YouTube Career
+
+MrBeast ne YouTube par revolution la diya. Unke videos ka main focus hota hai:
+
+* Extreme challenges
+* Huge cash prizes
+* Long-duration experiments
+* High-quality production
+
+Unka goal hamesha ye hota hai ki har naya video pichhle se **bigger aur better** ho.
+
+## Charity & Social Work
+
+MrBeast sirf entertainment tak limited nahi hain. Unhone kai charity initiatives start kiye:
+
+* **Team Trees** – 20 million se zyada ped lagwaye
+* **Team Seas** – Samundaron se plastic waste clean karne ka mission
+* Free food banks, houses, aur medical help
+
+## Businesses
+
+MrBeast ne successful businesses bhi build kiye hain:
+
+* **MrBeast Burger** – Virtual restaurant chain
+* **Feastables** – Snacks aur chocolate brand
+
+## Achievements
+
+* World ke most-subscribed individual YouTuber
+* Multiple YouTube awards
+* Guinness World Records holder
+
+## Vision
+
+MrBeast ka maanna hai ki paisa sirf kharch karne ke liye nahi, balki **logon ki madad karne aur duniya ko better jagah banane** ke liye hota hai.
+
+---
+
+MrBeast aaj ke time mein sirf ek YouTube channel nahi hai, balki ek global movement ban chuka hai jo logon ko inspire karta hai. Unke videos mein millions of dollars involve hote hain, aur unka impact duniya bhar mehsoos kiya jaata hai.
+
+
     </div>
-  );
+  )
 }
+
+export default page
